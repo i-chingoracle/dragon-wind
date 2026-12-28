@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "restore-still-works",
+    "kind": "interactive",
+    "goal": "The existing Restore from Backup flow and its specific error reporting still work on the Backup & Restore page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "startPath": "/admin/backup",
+    "steps": [
+      "Sign in",
+      "Open the Backup & Restore page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Backup"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Restore"
+      }
+    ]
+  }
+}

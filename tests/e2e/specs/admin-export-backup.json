@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "admin-export-backup",
+    "kind": "interactive",
+    "goal": "An admin exports a backup from the Backup & Restore page and the export finishes with a Most Recent Backup time shown",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Backup & Restore page",
+      "Press Export Backup"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Logout"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Export Backup"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Most Recent Backup"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "Export failed"
+      }
+    ]
+  }
+}

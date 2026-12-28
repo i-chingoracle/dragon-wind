@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "export-backup-completes",
+    "kind": "interactive",
+    "goal": "An admin exports a backup, sees the export finish with a success confirmation and an updated Most Recent Backup time",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Backup & Restore page",
+      "Press Export Backup"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Admin"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Export Backup"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Export complete"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "No backup has been created yet"
+      }
+    ]
+  }
+}

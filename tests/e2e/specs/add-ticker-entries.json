@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "add-ticker-entries",
+    "kind": "interactive",
+    "goal": "Add ticker entries from the Admin Ticker section and see them counted against the 30-entry limit",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Admin page",
+      "Open the Ticker tab",
+      "Add a ticker entry with the text Dragon Wind rises and press Add",
+      "Add a ticker entry with the text Storm over the peaks and press Add",
+      "Reload the page",
+      "Open the Admin page",
+      "Open the Ticker tab"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Admin"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Ticker"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "entries"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Dragon Wind rises"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Storm over the peaks"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "2 / 30 entries"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Dragon Wind"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "Ticker"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "2 / 30 entries"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "Storm over the peaks"
+      }
+    ]
+  }
+}

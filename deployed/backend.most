@@ -1,0 +1,1544 @@
+// Version: 4.0.0
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__256279894>
+  };
+type BlogEntry__1048591237 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__119145174 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__188448992 =
+  {
+    authorPrincipal : Principal;
+    content : RichText__515175503;
+    createdAt : Timestamp__301639476;
+    date : Text;
+    draft : Bool;
+    id : EntryId__144056575;
+    title : Text
+  };
+type BlogEntry__231248545 = BlogEntry__188448992;
+type BlogEntry__274255234 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__33657831 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__385591103 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__433459969 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__491873281 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__537686602 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__553330482 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__622772219 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__793351595 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__868352788 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__880381329 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogEntry__986995967 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type BlogSection__279886946 =
+  {#dragonWind; #healingForums; #warThreads; #zteFrank};
+type BlogSection__406378112 =
+  {#dragonWind; #healingForums; #warThreads; #zteFrank};
+type BroadcastLogEntry__1046243197 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__126516675 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__165103316 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__22039228 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__414566281 =
+  {
+    id : EntryId__144056575;
+    recipientCount : Nat;
+    sentAt : Timestamp__301639476;
+    subject : Text
+  };
+type BroadcastLogEntry__477728371 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__594876788 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__620170417 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__664306547 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__750361710 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__798612586 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__83104649 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type BroadcastLogEntry__856172902 =
+  {id : Nat; recipientCount : Nat; sentAt : Int; subject : Text};
+type ContactSubmission__1073210997 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__184458026 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__208416183 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__211213409 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__288459171 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__417695826 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__437946887 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__526247985 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__539717030 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__672314909 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__703945685 =
+  {
+    email : Text;
+    firstName : Text;
+    id : EntryId__144056575;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Timestamp__301639476
+  };
+type ContactSubmission__746165864 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__840488984 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__855418512 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type ContactSubmission__938159855 =
+  {
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    message : Text;
+    optedIn : Bool;
+    submittedAt : Int
+  };
+type Contributor__109038537 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__120972884 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__183819087 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__190129594 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__230588778 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__252939524 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__466043592 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__48741239 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__545983791 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__697537603 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__710732888 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__780915761 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__782103561 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__829552083 =
+  {addedAt : Timestamp__301639476; displayName : Text; principal : Principal};
+type Contributor__935383410 = Contributor__829552083;
+type Contributor__960510364 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Contributor__960544515 =
+  {addedAt : Int; displayName : Text; principal : Principal};
+type Data__26836670<T> = {var count : Nat__402453670; elements : [var ?T]};
+type Data__788600287<K, V> =
+  {var count : Nat__402453670; kvs : [var ?(K, V)]};
+type EntryId__144056575 = Nat;
+type ExportSession__513505227 =
+  {
+    var chunks : List__971900258<Text>;
+    var cursor : Nat;
+    var phase : Nat;
+    var section : Nat;
+    var totalChunks : Nat
+  };
+type ExportSession__887316462 =
+  {
+    var cursor : Nat;
+    var lastPiece : Text;
+    var pending : Text;
+    var pendingOffset : Nat;
+    var phase : Nat;
+    var pieceCount : Nat;
+    var section : Nat
+  };
+type Internal__490304972<K, V> =
+  {children : [var ?Node__431649168<K, V>]; data : Data__788600287<K, V>};
+type Internal__761035883<T> =
+  {children : [var ?Node__618883238<T>]; data : Data__26836670<T>};
+type Json__217598183 =
+  {
+    #array : [Json__217598183];
+    #bool : Bool;
+    #null_;
+    #number : {#float : Float; #int : Int};
+    #object_ : [(Text, Json__217598183)];
+    #string : Text
+  };
+type Json__995393710 = Json__217598183;
+type Language__539093643 = {#de; #en; #es; #fr; #pt; #ru; #uk; #zh};
+type Language__99521418 = {#de; #en; #es; #fr; #pt; #ru; #uk; #zh};
+type Leaf__230697251<T> = {data : Data__26836670<T>};
+type Leaf__980843946<K, V> = {data : Data__788600287<K, V>};
+type List__150337535<T> =
+  {
+    var blockIndex : Nat__402453670;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__402453670
+  };
+type List__971900258<T> = List__150337535<T>;
+type Map__708614415<K, V> = Map__971250969<K, V>;
+type Map__89396485<K, V> =
+  {var root : Node__431649168<K, V>; var size : Nat__402453670};
+type Map__971250969<K, V> = Map__89396485<K, V>;
+type Nat__402453670 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__200897868 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__83104649>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__746165864>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__300050512;
+        var baseRules : ?PageRecord__300050512;
+        var supportPage : ?PageRecord__300050512
+      };
+    contributors : List__971900258<Contributor__48741239>;
+    dragonWind : List__971900258<BlogEntry__385591103>;
+    healingForums : List__971900258<BlogEntry__385591103>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, NewRestoreSession__162589333>;
+    ticker : List__971900258<TickerEntry__801644882>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__385591103>;
+    zteFrank : List__971900258<BlogEntry__385591103>
+  };
+type NewActor__248680863 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__750361710>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__526247985>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__686129929;
+        var baseRules : ?PageRecord__686129929;
+        var supportPage : ?PageRecord__686129929
+      };
+    contributors : List__971900258<Contributor__960510364>;
+    dragonWind : List__971900258<BlogEntry__537686602>;
+    healingForums : List__971900258<BlogEntry__537686602>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__703768932>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__537686602>;
+    zteFrank : List__971900258<BlogEntry__537686602>
+  };
+type NewActor__299781697 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__1046243197>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__211213409>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__754988868;
+        var baseRules : ?PageRecord__754988868;
+        var supportPage : ?PageRecord__754988868
+      };
+    contributors : List__971900258<Contributor__960544515>;
+    dragonWind : List__971900258<BlogEntry__553330482>;
+    healingForums : List__971900258<BlogEntry__553330482>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__411097693>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__553330482>;
+    zteFrank : List__971900258<BlogEntry__553330482>
+  };
+type NewActor__451465665 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__477728371>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__288459171>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__660009551;
+        var baseRules : ?PageRecord__660009551;
+        var supportPage : ?PageRecord__660009551
+      };
+    contributors : List__971900258<Contributor__545983791>;
+    dragonWind : List__971900258<BlogEntry__868352788>;
+    exportSessionState : {var nextId : Nat};
+    exportSessions : Map__708614415<Nat, NewExportSession__1056478228>;
+    healingForums : List__971900258<BlogEntry__868352788>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, RestoreSession__964438561>;
+    ticker : List__971900258<TickerEntry__913634103>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__868352788>;
+    zteFrank : List__971900258<BlogEntry__868352788>
+  };
+type NewActor__556041151 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__126516675>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__208416183>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__817503875;
+        var baseRules : ?PageRecord__817503875;
+        var supportPage : ?PageRecord__817503875
+      };
+    contributors : List__971900258<Contributor__780915761>;
+    dragonWind : List__971900258<BlogEntry__793351595>;
+    healingForums : List__971900258<BlogEntry__793351595>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__1056968377>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__793351595>;
+    zteFrank : List__971900258<BlogEntry__793351595>
+  };
+type NewActor__560217798 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__620170417>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__672314909>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__969999354;
+        var baseRules : ?PageRecord__969999354;
+        var supportPage : ?PageRecord__969999354
+      };
+    contributors : List__971900258<Contributor__230588778>;
+    dragonWind : List__971900258<BlogEntry__433459969>;
+    healingForums : List__971900258<BlogEntry__433459969>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__135606173>;
+    tickerState : {var nextId : Nat};
+    translationCache :
+      Map__708614415<TranslationKey__665772787, Translation__380176318>;
+    warThreads : List__971900258<BlogEntry__433459969>;
+    zteFrank : List__971900258<BlogEntry__433459969>
+  };
+type NewActor__642369280 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    contentState :
+      {
+        var aboutPage : ?PageRecord__992919121;
+        var baseRules : ?PageRecord__992919121;
+        var supportPage : ?PageRecord__992919121
+      };
+    contributors : List__971900258<Contributor__466043592>;
+    dragonWind : List__971900258<BlogEntry__33657831>;
+    healingForums : List__971900258<BlogEntry__33657831>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__295553781>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__33657831>;
+    zteFrank : List__971900258<BlogEntry__33657831>
+  };
+type NewActor__669452294 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__840488984>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__151236365;
+        var baseRules : ?PageRecord__151236365;
+        var supportPage : ?PageRecord__151236365
+      };
+    contributors : List__971900258<Contributor__109038537>;
+    dragonWind : List__971900258<BlogEntry__622772219>;
+    healingForums : List__971900258<BlogEntry__622772219>;
+    ticker : List__971900258<TickerEntry__207796965>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__622772219>;
+    zteFrank : List__971900258<BlogEntry__622772219>
+  };
+type NewActor__699896734 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__22039228>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__1073210997>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__248300391;
+        var baseRules : ?PageRecord__248300391;
+        var supportPage : ?PageRecord__248300391
+      };
+    contributors : List__971900258<Contributor__782103561>;
+    dragonWind : List__971900258<BlogEntry__274255234>;
+    exportSessionState : {var nextId : Nat};
+    exportSessions : Map__708614415<Nat, NewExportSession__461545457>;
+    healingForums : List__971900258<BlogEntry__274255234>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, RestoreSession__962900298>;
+    ticker : List__971900258<TickerEntry__277538919>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__274255234>;
+    zteFrank : List__971900258<BlogEntry__274255234>
+  };
+type NewActor__738918276 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__856172902>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__938159855>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__714729223;
+        var baseRules : ?PageRecord__714729223;
+        var supportPage : ?PageRecord__714729223
+      };
+    contributors : List__971900258<Contributor__697537603>;
+    dragonWind : List__971900258<NewBlogEntry__596343631>;
+    healingForums : List__971900258<NewBlogEntry__596343631>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__765968948>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<NewBlogEntry__596343631>;
+    zteFrank : List__971900258<NewBlogEntry__596343631>
+  };
+type NewActor__830922635 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__165103316>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__855418512>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__149765794;
+        var baseRules : ?PageRecord__149765794;
+        var supportPage : ?PageRecord__149765794
+      };
+    contributors : List__971900258<Contributor__120972884>;
+    dragonWind : List__971900258<BlogEntry__491873281>;
+    exportSessionState : {var nextId : Nat};
+    exportSessions : Map__708614415<Nat, ExportSession__513505227>;
+    healingForums : List__971900258<BlogEntry__491873281>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, RestoreSession__205802026>;
+    ticker : List__971900258<TickerEntry__1064500461>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__491873281>;
+    zteFrank : List__971900258<BlogEntry__491873281>
+  };
+type NewActor__898036220 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__664306547>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__437946887>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__986427547;
+        var baseRules : ?PageRecord__986427547;
+        var supportPage : ?PageRecord__986427547
+      };
+    contributors : List__971900258<Contributor__183819087>;
+    dragonWind : List__971900258<BlogEntry__880381329>;
+    healingForums : List__971900258<BlogEntry__880381329>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, RestoreSession__750733319>;
+    ticker : List__971900258<TickerEntry__456640147>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__880381329>;
+    zteFrank : List__971900258<BlogEntry__880381329>
+  };
+type NewActor__937507792 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__798612586>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__417695826>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__700664530;
+        var baseRules : ?PageRecord__700664530;
+        var supportPage : ?PageRecord__700664530
+      };
+    contributors : List__971900258<Contributor__252939524>;
+    dragonWind : List__971900258<BlogEntry__1048591237>;
+    healingForums : List__971900258<BlogEntry__1048591237>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__752281417>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__1048591237>;
+    zteFrank : List__971900258<BlogEntry__1048591237>
+  };
+type NewActor__943878341 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    contentState :
+      {
+        var aboutPage : ?PageRecord__1055215704;
+        var baseRules : ?PageRecord__1055215704;
+        var supportPage : ?PageRecord__1055215704
+      };
+    contributors : List__971900258<Contributor__190129594>;
+    dragonWind : List__971900258<BlogEntry__119145174>;
+    healingForums : List__971900258<BlogEntry__119145174>;
+    ticker : List__971900258<TickerEntry__587465365>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__119145174>;
+    zteFrank : List__971900258<BlogEntry__119145174>
+  };
+type NewActor__96998807 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__594876788>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__539717030>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__144289323;
+        var baseRules : ?PageRecord__144289323;
+        var supportPage : ?PageRecord__144289323
+      };
+    contributors : List__971900258<Contributor__710732888>;
+    dragonWind : List__971900258<BlogEntry__986995967>;
+    healingForums : List__971900258<BlogEntry__986995967>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, NewRestoreSession__127667059>;
+    ticker : List__971900258<TickerEntry__25589563>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__986995967>;
+    zteFrank : List__971900258<BlogEntry__986995967>
+  };
+type NewBlogEntry__596343631 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    draft : Bool;
+    id : Nat;
+    title : Text
+  };
+type NewExportSession__1056478228 =
+  {
+    var chunks : List__971900258<Text>;
+    var cursor : Nat;
+    var pending : Text;
+    var pendingOffset : Nat;
+    var phase : Nat;
+    var section : Nat;
+    var totalChunks : Nat
+  };
+type NewExportSession__461545457 =
+  {
+    var cursor : Nat;
+    var lastPiece : Text;
+    var pending : Text;
+    var pendingOffset : Nat;
+    var phase : Nat;
+    var pieceCount : Nat;
+    var section : Nat
+  };
+type NewRestoreSession__127667059 =
+  {
+    var assembled : ?Text;
+    var chunks : Map__708614415<Nat, Text>;
+    var cursor : Nat;
+    var phase : Nat;
+    var received : Nat;
+    var root : ?[(Text, Json__995393710)];
+    var section : Nat;
+    var staged : ?StagedRestore__1066056511;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type NewRestoreSession__162589333 =
+  {
+    var chars : ?[Char];
+    var chunks : Map__708614415<Nat, Text>;
+    var claimed : Set__414064950<Nat>;
+    var cursor : Nat;
+    var maxId : Nat;
+    var nextNew : Nat;
+    var phase : Nat;
+    var received : Nat;
+    var section : Nat;
+    var staged : ?StagedRestore__1055559855;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type Node__431649168<K, V> =
+  {#internal : Internal__490304972<K, V>; #leaf : Leaf__980843946<K, V>};
+type Node__618883238<T> =
+  {#internal : Internal__761035883<T>; #leaf : Leaf__230697251<T>};
+type OldActor__1028398009 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    contentState :
+      {
+        var aboutPage : ?PageRecord__686129929;
+        var baseRules : ?PageRecord__686129929;
+        var supportPage : ?PageRecord__686129929
+      };
+    contributors : List__971900258<Contributor__960510364>;
+    dragonWind : List__971900258<BlogEntry__537686602>;
+    healingForums : List__971900258<BlogEntry__537686602>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__703768932>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__537686602>;
+    zteFrank : List__971900258<BlogEntry__537686602>
+  };
+type OldActor__190834961 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__126516675>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__208416183>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__817503875;
+        var baseRules : ?PageRecord__817503875;
+        var supportPage : ?PageRecord__817503875
+      };
+    contributors : List__971900258<Contributor__780915761>;
+    dragonWind : List__971900258<BlogEntry__793351595>;
+    healingForums : List__971900258<BlogEntry__793351595>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__1056968377>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__793351595>;
+    zteFrank : List__971900258<BlogEntry__793351595>
+  };
+type OldActor__196791473 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__165103316>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__855418512>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__149765794;
+        var baseRules : ?PageRecord__149765794;
+        var supportPage : ?PageRecord__149765794
+      };
+    contributors : List__971900258<Contributor__120972884>;
+    dragonWind : List__971900258<BlogEntry__491873281>;
+    healingForums : List__971900258<BlogEntry__491873281>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, RestoreSession__205802026>;
+    ticker : List__971900258<TickerEntry__1064500461>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__491873281>;
+    zteFrank : List__971900258<BlogEntry__491873281>
+  };
+type OldActor__387934075 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__594876788>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__539717030>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__144289323;
+        var baseRules : ?PageRecord__144289323;
+        var supportPage : ?PageRecord__144289323
+      };
+    contributors : List__971900258<Contributor__710732888>;
+    dragonWind : List__971900258<BlogEntry__986995967>;
+    healingForums : List__971900258<BlogEntry__986995967>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, OldRestoreSession__99515999>;
+    ticker : List__971900258<TickerEntry__25589563>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__986995967>;
+    zteFrank : List__971900258<BlogEntry__986995967>
+  };
+type OldActor__426534626 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__83104649>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__746165864>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__300050512;
+        var baseRules : ?PageRecord__300050512;
+        var supportPage : ?PageRecord__300050512
+      };
+    contributors : List__971900258<Contributor__48741239>;
+    dragonWind : List__971900258<BlogEntry__385591103>;
+    healingForums : List__971900258<BlogEntry__385591103>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, OldRestoreSession__535676785>;
+    ticker : List__971900258<TickerEntry__801644882>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__385591103>;
+    zteFrank : List__971900258<BlogEntry__385591103>
+  };
+type OldActor__488948768 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__477728371>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__288459171>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__660009551;
+        var baseRules : ?PageRecord__660009551;
+        var supportPage : ?PageRecord__660009551
+      };
+    contributors : List__971900258<Contributor__545983791>;
+    dragonWind : List__971900258<BlogEntry__868352788>;
+    exportSessionState : {var nextId : Nat};
+    exportSessions : Map__708614415<Nat, OldExportSession__582413722>;
+    healingForums : List__971900258<BlogEntry__868352788>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, RestoreSession__964438561>;
+    ticker : List__971900258<TickerEntry__913634103>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__868352788>;
+    zteFrank : List__971900258<BlogEntry__868352788>
+  };
+type OldActor__497271115 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__22039228>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__1073210997>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__248300391;
+        var baseRules : ?PageRecord__248300391;
+        var supportPage : ?PageRecord__248300391
+      };
+    contributors : List__971900258<Contributor__782103561>;
+    dragonWind : List__971900258<BlogEntry__274255234>;
+    exportSessionState : {var nextId : Nat};
+    exportSessions : Map__708614415<Nat, OldExportSession__154105065>;
+    healingForums : List__971900258<BlogEntry__274255234>;
+    mediaUrls : List__971900258<Text>;
+    restoreSessionState : {var nextId : Nat};
+    restoreSessions : Map__708614415<Nat, RestoreSession__962900298>;
+    ticker : List__971900258<TickerEntry__277538919>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__274255234>;
+    zteFrank : List__971900258<BlogEntry__274255234>
+  };
+type OldActor__515909299 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__664306547>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__437946887>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__986427547;
+        var baseRules : ?PageRecord__986427547;
+        var supportPage : ?PageRecord__986427547
+      };
+    contributors : List__971900258<Contributor__183819087>;
+    dragonWind : List__971900258<BlogEntry__880381329>;
+    healingForums : List__971900258<BlogEntry__880381329>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__456640147>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__880381329>;
+    zteFrank : List__971900258<BlogEntry__880381329>
+  };
+type OldActor__544058320 = {};
+type OldActor__563697336 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__1046243197>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__211213409>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__754988868;
+        var baseRules : ?PageRecord__754988868;
+        var supportPage : ?PageRecord__754988868
+      };
+    contributors : List__971900258<Contributor__960544515>;
+    dragonWind : List__971900258<BlogEntry__553330482>;
+    healingForums : List__971900258<BlogEntry__553330482>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__411097693>;
+    tickerState : {var nextId : Nat};
+    translationCache :
+      Map__708614415<TranslationKey__890031874, Translation__57773836>;
+    warThreads : List__971900258<BlogEntry__553330482>;
+    zteFrank : List__971900258<BlogEntry__553330482>
+  };
+type OldActor__606090735 =
+  {
+    accessControlState : AccessControlState__204832294;
+    backupState : {var lastBackupAt : ?Int; var lastRestoreAt : ?Int};
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__798612586>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__417695826>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__700664530;
+        var baseRules : ?PageRecord__700664530;
+        var supportPage : ?PageRecord__700664530
+      };
+    contributors : List__971900258<Contributor__252939524>;
+    dragonWind : List__971900258<BlogEntry__1048591237>;
+    healingForums : List__971900258<BlogEntry__1048591237>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__752281417>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__1048591237>;
+    zteFrank : List__971900258<BlogEntry__1048591237>
+  };
+type OldActor__676913848 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    contentState :
+      {
+        var aboutPage : ?PageRecord__992919121;
+        var baseRules : ?PageRecord__992919121;
+        var supportPage : ?PageRecord__992919121
+      };
+    contributors : List__971900258<Contributor__466043592>;
+    dragonWind : List__971900258<BlogEntry__33657831>;
+    healingForums : List__971900258<BlogEntry__33657831>;
+    ticker : List__971900258<TickerEntry__295553781>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__33657831>;
+    zteFrank : List__971900258<BlogEntry__33657831>
+  };
+type OldActor__711029036 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__620170417>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__672314909>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__969999354;
+        var baseRules : ?PageRecord__969999354;
+        var supportPage : ?PageRecord__969999354
+      };
+    contributors : List__971900258<Contributor__230588778>;
+    dragonWind : List__971900258<BlogEntry__433459969>;
+    healingForums : List__971900258<BlogEntry__433459969>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__135606173>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__433459969>;
+    zteFrank : List__971900258<BlogEntry__433459969>
+  };
+type OldActor__788791632 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    broadcastLog : List__971900258<BroadcastLogEntry__856172902>;
+    broadcastLogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__938159855>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__714729223;
+        var baseRules : ?PageRecord__714729223;
+        var supportPage : ?PageRecord__714729223
+      };
+    contributors : List__971900258<Contributor__697537603>;
+    dragonWind : List__971900258<OldBlogEntry__592310060>;
+    healingForums : List__971900258<OldBlogEntry__592310060>;
+    mediaUrls : List__971900258<Text>;
+    ticker : List__971900258<TickerEntry__765968948>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<OldBlogEntry__592310060>;
+    zteFrank : List__971900258<OldBlogEntry__592310060>
+  };
+type OldActor__8775998 =
+  {
+    accessControlState : AccessControlState__204832294;
+    blogState : {var nextId : Nat};
+    contactState : {var nextId : Nat};
+    contactSubmissions : List__971900258<ContactSubmission__184458026>;
+    contentState :
+      {
+        var aboutPage : ?PageRecord__1055215704;
+        var baseRules : ?PageRecord__1055215704;
+        var supportPage : ?PageRecord__1055215704
+      };
+    contributors : List__971900258<Contributor__190129594>;
+    dragonWind : List__971900258<BlogEntry__119145174>;
+    healingForums : List__971900258<BlogEntry__119145174>;
+    ticker : List__971900258<TickerEntry__587465365>;
+    tickerState : {var nextId : Nat};
+    warThreads : List__971900258<BlogEntry__119145174>;
+    zteFrank : List__971900258<BlogEntry__119145174>
+  };
+type OldBlogEntry__592310060 =
+  {
+    authorPrincipal : Principal;
+    content : Text;
+    createdAt : Int;
+    date : Text;
+    id : Nat;
+    title : Text
+  };
+type OldExportSession__154105065 =
+  {
+    var chunks : List__971900258<Text>;
+    var cursor : Nat;
+    var pending : Text;
+    var pendingOffset : Nat;
+    var phase : Nat;
+    var section : Nat;
+    var totalChunks : Nat
+  };
+type OldExportSession__582413722 =
+  {
+    var chunks : List__971900258<Text>;
+    var cursor : Nat;
+    var phase : Nat;
+    var section : Nat;
+    var totalChunks : Nat
+  };
+type OldRestoreSession__535676785 =
+  {
+    var assembled : ?Text;
+    var chunks : Map__708614415<Nat, Text>;
+    var cursor : Nat;
+    var phase : Nat;
+    var received : Nat;
+    var root : ?[(Text, Json__995393710)];
+    var section : Nat;
+    var staged : ?OldStagedRestore__511375554;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type OldRestoreSession__99515999 =
+  {
+    var chunks : Map__708614415<Nat, Text>;
+    var received : Nat;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type OldStagedRestore__511375554 =
+  {
+    var aboutPage : ?PageRecord__300050512;
+    var baseRules : ?PageRecord__300050512;
+    var contributors : List__971900258<Contributor__48741239>;
+    var dragonWind : List__971900258<BlogEntry__385591103>;
+    var healingForums : List__971900258<BlogEntry__385591103>;
+    var supportPage : ?PageRecord__300050512;
+    var ticker : List__971900258<TickerEntry__801644882>;
+    var warThreads : List__971900258<BlogEntry__385591103>;
+    var zteFrank : List__971900258<BlogEntry__385591103>
+  };
+type PageKey__573646288 = {#about; #baseRules; #support};
+type PageKey__797719838 = {#about; #baseRules; #support};
+type PageRecord__1055215704 = {content : Text; updatedAt : Int};
+type PageRecord__144289323 = {content : Text; updatedAt : Int};
+type PageRecord__149765794 = {content : Text; updatedAt : Int};
+type PageRecord__151236365 = {content : Text; updatedAt : Int};
+type PageRecord__248300391 = {content : Text; updatedAt : Int};
+type PageRecord__300050512 = {content : Text; updatedAt : Int};
+type PageRecord__564235515 =
+  {content : RichText__515175503; updatedAt : Timestamp__301639476};
+type PageRecord__660009551 = {content : Text; updatedAt : Int};
+type PageRecord__686129929 = {content : Text; updatedAt : Int};
+type PageRecord__700664530 = {content : Text; updatedAt : Int};
+type PageRecord__714729223 = {content : Text; updatedAt : Int};
+type PageRecord__754988868 = {content : Text; updatedAt : Int};
+type PageRecord__817503875 = {content : Text; updatedAt : Int};
+type PageRecord__884879543 = PageRecord__564235515;
+type PageRecord__969999354 = {content : Text; updatedAt : Int};
+type PageRecord__986427547 = {content : Text; updatedAt : Int};
+type PageRecord__992919121 = {content : Text; updatedAt : Int};
+type RestoreSession__205802026 =
+  {
+    var chars : ?[Char];
+    var chunks : Map__708614415<Nat, Text>;
+    var claimed : Set__414064950<Nat>;
+    var cursor : Nat;
+    var maxId : Nat;
+    var nextNew : Nat;
+    var phase : Nat;
+    var received : Nat;
+    var section : Nat;
+    var staged : ?StagedRestore__472473209;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type RestoreSession__727702039 =
+  {
+    var chars : ?[Char];
+    var chunks : Map__708614415<Nat, Text>;
+    var claimed : Set__414064950<Nat>;
+    var cursor : Nat;
+    var maxId : Nat;
+    var nextNew : Nat;
+    var phase : Nat;
+    var received : Nat;
+    var section : Nat;
+    var staged : ?StagedRestore__637714591;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type RestoreSession__750733319 =
+  {
+    var chunks : Map__708614415<Nat, Text>;
+    var received : Nat;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type RestoreSession__962900298 =
+  {
+    var chars : ?[Char];
+    var chunks : Map__708614415<Nat, Text>;
+    var claimed : Set__414064950<Nat>;
+    var cursor : Nat;
+    var maxId : Nat;
+    var nextNew : Nat;
+    var phase : Nat;
+    var received : Nat;
+    var section : Nat;
+    var staged : ?StagedRestore__590320029;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type RestoreSession__964438561 =
+  {
+    var chars : ?[Char];
+    var chunks : Map__708614415<Nat, Text>;
+    var claimed : Set__414064950<Nat>;
+    var cursor : Nat;
+    var maxId : Nat;
+    var nextNew : Nat;
+    var phase : Nat;
+    var received : Nat;
+    var section : Nat;
+    var staged : ?StagedRestore__189300427;
+    var totalBytes : Nat;
+    var totalChunks : Nat
+  };
+type RichText__515175503 = Text;
+type Set__125771042<T> =
+  {var root : Node__618883238<T>; var size : Nat__402453670};
+type Set__414064950<T> = Set__125771042<T>;
+type StagedRestore__1055559855 =
+  {
+    var aboutPage : ?PageRecord__300050512;
+    var baseRules : ?PageRecord__300050512;
+    var contributors : List__971900258<Contributor__48741239>;
+    var dragonWind : List__971900258<BlogEntry__385591103>;
+    var healingForums : List__971900258<BlogEntry__385591103>;
+    var supportPage : ?PageRecord__300050512;
+    var ticker : List__971900258<TickerEntry__801644882>;
+    var warThreads : List__971900258<BlogEntry__385591103>;
+    var zteFrank : List__971900258<BlogEntry__385591103>
+  };
+type StagedRestore__1066056511 =
+  {
+    var aboutPage : ?PageRecord__144289323;
+    var baseRules : ?PageRecord__144289323;
+    var contributors : List__971900258<Contributor__710732888>;
+    var dragonWind : List__971900258<BlogEntry__986995967>;
+    var healingForums : List__971900258<BlogEntry__986995967>;
+    var supportPage : ?PageRecord__144289323;
+    var ticker : List__971900258<TickerEntry__25589563>;
+    var warThreads : List__971900258<BlogEntry__986995967>;
+    var zteFrank : List__971900258<BlogEntry__986995967>
+  };
+type StagedRestore__189300427 =
+  {
+    var aboutPage : ?PageRecord__660009551;
+    var baseRules : ?PageRecord__660009551;
+    var contributors : List__971900258<Contributor__545983791>;
+    var dragonWind : List__971900258<BlogEntry__868352788>;
+    var healingForums : List__971900258<BlogEntry__868352788>;
+    var supportPage : ?PageRecord__660009551;
+    var ticker : List__971900258<TickerEntry__913634103>;
+    var warThreads : List__971900258<BlogEntry__868352788>;
+    var zteFrank : List__971900258<BlogEntry__868352788>
+  };
+type StagedRestore__472473209 =
+  {
+    var aboutPage : ?PageRecord__149765794;
+    var baseRules : ?PageRecord__149765794;
+    var contributors : List__971900258<Contributor__120972884>;
+    var dragonWind : List__971900258<BlogEntry__491873281>;
+    var healingForums : List__971900258<BlogEntry__491873281>;
+    var supportPage : ?PageRecord__149765794;
+    var ticker : List__971900258<TickerEntry__1064500461>;
+    var warThreads : List__971900258<BlogEntry__491873281>;
+    var zteFrank : List__971900258<BlogEntry__491873281>
+  };
+type StagedRestore__590320029 =
+  {
+    var aboutPage : ?PageRecord__248300391;
+    var baseRules : ?PageRecord__248300391;
+    var contributors : List__971900258<Contributor__782103561>;
+    var dragonWind : List__971900258<BlogEntry__274255234>;
+    var healingForums : List__971900258<BlogEntry__274255234>;
+    var supportPage : ?PageRecord__248300391;
+    var ticker : List__971900258<TickerEntry__277538919>;
+    var warThreads : List__971900258<BlogEntry__274255234>;
+    var zteFrank : List__971900258<BlogEntry__274255234>
+  };
+type StagedRestore__637714591 =
+  {
+    var aboutPage : ?PageRecord__884879543;
+    var baseRules : ?PageRecord__884879543;
+    var contributors : List__971900258<Contributor__935383410>;
+    var dragonWind : List__971900258<BlogEntry__231248545>;
+    var healingForums : List__971900258<BlogEntry__231248545>;
+    var supportPage : ?PageRecord__884879543;
+    var ticker : List__971900258<TickerEntry__79248853>;
+    var warThreads : List__971900258<BlogEntry__231248545>;
+    var zteFrank : List__971900258<BlogEntry__231248545>
+  };
+type TickerEntry__1056968377 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__1064500461 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__135606173 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__207796965 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__25589563 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__277538919 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__295553781 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__384400672 =
+  {content : Text; id : EntryId__144056575; order : Nat};
+type TickerEntry__411097693 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__456640147 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__587465365 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__703768932 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__752281417 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__765968948 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__79248853 = TickerEntry__384400672;
+type TickerEntry__801644882 = {content : Text; id : Nat; order : Nat};
+type TickerEntry__913634103 = {content : Text; id : Nat; order : Nat};
+type Timestamp__301639476 = Int;
+type TranslatedEntry__536311665 = {content : Text; title : Text};
+type TranslatedEntry__862694673 = {content : Text; title : Text};
+type TranslatedPage__973124880 = {content : Text};
+type TranslatedPage__978967262 = {content : Text};
+type TranslationKey__665772787 =
+  {
+    #entry :
+      {
+        id : Nat;
+        language : Language__539093643;
+        section : BlogSection__406378112
+      };
+    #page : {language : Language__539093643; pageKey : PageKey__573646288}
+  };
+type TranslationKey__890031874 =
+  {
+    #entry :
+      {
+        id : Nat;
+        language : Language__99521418;
+        section : BlogSection__279886946
+      };
+    #page : {language : Language__99521418; pageKey : PageKey__797719838}
+  };
+type Translation__380176318 =
+  {#entry : TranslatedEntry__862694673; #page : TranslatedPage__978967262};
+type Translation__57773836 =
+  {#entry : TranslatedEntry__536311665; #page : TranslatedPage__973124880};
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "20260608_120000_Init" : OldActor__544058320 -> NewActor__669452294;
+  "20260610_180000_DropContacts" :
+    (old : OldActor__8775998) -> NewActor__943878341;
+  "20260612_120000_AddMediaUrls" :
+    (old : OldActor__676913848) -> NewActor__642369280;
+  "20260614_120000_AddContactsBack" :
+    (old : OldActor__1028398009) -> NewActor__248680863;
+  "20260730_000000" : (old : OldActor__788791632) -> NewActor__738918276;
+  "20260731_000000" : (old : OldActor__711029036) -> NewActor__560217798;
+  "20260802_194455" : (old : OldActor__563697336) -> NewActor__299781697;
+  "20260910_000000" : (old : OldActor__190834961) -> NewActor__556041151;
+  "20260915_000000" : (old : OldActor__606090735) -> NewActor__937507792;
+  "20261026_120000" : (old : OldActor__515909299) -> NewActor__898036220;
+  "20261027_000000" : (old : OldActor__387934075) -> NewActor__96998807;
+  "20261028_000000" : (old : OldActor__426534626) -> NewActor__200897868;
+  "20261129_000000" : (old : OldActor__196791473) -> NewActor__830922635;
+  "20261130_000000" : (old : OldActor__488948768) -> NewActor__451465665;
+  "20261201_000000" : (old : OldActor__497271115) -> NewActor__699896734
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__708614415<Principal, UserRole__256279894>
+    };
+  stable backupState :
+    {
+      var lastBackupAt : ?Timestamp__301639476;
+      var lastRestoreAt : ?Timestamp__301639476
+    };
+  stable blogState : {var nextId : Nat};
+  stable broadcastLog :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?BroadcastLogEntry__414566281]];
+      var elementIndex : Nat__402453670
+    };
+  stable broadcastLogState : {var nextId : Nat};
+  stable contactState : {var nextId : Nat};
+  stable contactSubmissions :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?ContactSubmission__703945685]];
+      var elementIndex : Nat__402453670
+    };
+  stable contentState :
+    {
+      var aboutPage : ?PageRecord__564235515;
+      var baseRules : ?PageRecord__564235515;
+      var supportPage : ?PageRecord__564235515
+    };
+  stable contributors :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?Contributor__829552083]];
+      var elementIndex : Nat__402453670
+    };
+  stable dragonWind :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?BlogEntry__188448992]];
+      var elementIndex : Nat__402453670
+    };
+  stable exportSessionState : {var nextId : Nat};
+  stable exportSessions :
+    {
+      var root : Node__431649168<Nat, ExportSession__887316462>;
+      var size : Nat__402453670
+    };
+  stable healingForums :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?BlogEntry__188448992]];
+      var elementIndex : Nat__402453670
+    };
+  stable mediaUrls :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?Text]];
+      var elementIndex : Nat__402453670
+    };
+  stable restoreSessionState : {var nextId : Nat};
+  stable restoreSessions :
+    {
+      var root : Node__431649168<Nat, RestoreSession__727702039>;
+      var size : Nat__402453670
+    };
+  stable ticker :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?TickerEntry__384400672]];
+      var elementIndex : Nat__402453670
+    };
+  stable tickerState : {var nextId : Nat};
+  stable warThreads :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?BlogEntry__188448992]];
+      var elementIndex : Nat__402453670
+    };
+  stable zteFrank :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?BlogEntry__188448992]];
+      var elementIndex : Nat__402453670
+    }
+};

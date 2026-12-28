@@ -1,0 +1,671 @@
+{
+  "version": 1,
+  "flows": {
+    "add-ticker-entries": {
+      "flowId": "add-ticker-entries",
+      "specDigest": "2476d77c71d51ea4b0cdfda0623e3d271811841f61cd64ca99400355a7d84801",
+      "status": "recorded",
+      "recordedAt": "2026-11-26T19:48:52.786Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "8890335cf647d5bc87e9388641907450c6429fac574401281c09a60e74c4cac6.json",
+        "4987a567be5dd56439ac578fc4ae57286a8cf378e36126b8cb4e2a7f520c5abe.json",
+        "a8aeed0c6e265b54f2b9659814e1aace2e662be7ece7cf6c233bb4c9043175ca.json",
+        "f71df52c26a12d0c46927020e31e4510a997e1b503b295aa27cc8827b6b8c28f.json",
+        "78a0129960e964ac57faf4d08f048a6909b8d47b43e441b9df7f34e114c23a91.json",
+        "16cc5b177cf69ceeecf836b6086896297fbb1c6078bb34ad8cdaac7611e8afd6.json"
+      ],
+      "noChangeSteps": [
+        6
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin"
+      ]
+    },
+    "admin-access-and-profile-panel": {
+      "flowId": "admin-access-and-profile-panel",
+      "specDigest": "39a6b35ea39681e29dfc9054c20321ab67d4adacae7d3f10a36236b8283b72f6",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T15:54:20.670Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "98f833048d3c8ab5e0e0764b46a56fd8fd283cbbd0ba467714c5a46af7526f26.json",
+        "53b61649218048b76a409137c001f8067bc1bebdf13385fdfa934a43cb7a4ab8.json",
+        "8b85d909fe68a499ea1623fa57e7aa1e61edb7ac9cf0730f1c999a01a4bdb98f.json",
+        "b05511e1d1791e31c5a0e7a746984dce7348ffdaf5627a5350ab69eb7979fa28.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "profile-principal",
+        "profile-signed-out",
+        "ticker-shows-messages"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "profile-principal",
+        "profile-signed-out",
+        "ticker-shows-messages"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin",
+        "/admin/backup",
+        "/profile"
+      ]
+    },
+    "admin-export-backup": {
+      "flowId": "admin-export-backup",
+      "specDigest": "9db675a7a95077b9db64535eaba853b97aea2be212e404da9ab4611fd60f2166",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T18:56:54.961Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "9ead6fe732e3bc6b2ea1da4280c9df5d4eb3c4b031de82a618aecde30af56627.json",
+        "38913b583f31ac9ec4828f658dc8e0d1899bc8408e27f6c8ff7e29cd40e3cab0.json"
+      ],
+      "noChangeSteps": [
+        2
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-cannot-export",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-cannot-export",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin",
+        "/admin/backup"
+      ]
+    },
+    "backup-page-admin-gated": {
+      "flowId": "backup-page-admin-gated",
+      "specDigest": "e6e1054610c23a4eea5aafa7b1ac20eefeb34f6558956717ed692fefc753c984",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T20:13:56.260Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "9e18cdfaaec0473e1fc3e0045a82db5d8c3c3e87f759ce79d9bba1f36a759560.json",
+        "98824237f9cb236f07ae6180d3570959296c68966da4ffcedc0f7b52c5aa83d3.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "admin-export-backup",
+        "export-backup-completes",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-cannot-export",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "admin-export-backup",
+        "export-backup-completes",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-cannot-export",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin",
+        "/admin/backup"
+      ]
+    },
+    "export-backup-completes": {
+      "flowId": "export-backup-completes",
+      "specDigest": "f8eaa2cd7cb5bbacbd8e695321d9de825261e84a7b94a98ab6fe513236ce9de2",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T20:13:56.245Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "c3f47c12da761faffd5fefe540550873c8cb89d19559938b088be72fd7cd064b.json",
+        "ca69a61f4b90978559cf85c3a186978e800f2fdba0b47c235ad2fca13e3fd904.json",
+        "0d8c0f89870fc871958105fcb1713bd4effaf457b74c27bc45d9bbc1e8be1c2d.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "admin-export-backup",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-cannot-export",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "admin-export-backup",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-cannot-export",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin",
+        "/admin/backup"
+      ]
+    },
+    "export-backup-download": {
+      "flowId": "export-backup-download",
+      "specDigest": "bd987d807f17b84c03d89e67c0c8de3b0e887e1b3636a65cd60279c1f64fa130",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T19:12:51.719Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "00490a4868a203f7413536af9efdb249a8635e01586e05cba28a3f5ff249876a.json",
+        "8feacbd4a7b2c6132e52d0c6d36114ca606a8748119d0d717c162626be29d21b.json"
+      ],
+      "noChangeSteps": [
+        1
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "profile-principal",
+        "profile-signed-out",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "profile-principal",
+        "profile-signed-out",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/admin/backup"
+      ]
+    },
+    "export-backup-downloads": {
+      "flowId": "export-backup-downloads",
+      "specDigest": "91b96e579fd1d0427387438da37af3694308115b666ef400277b4377fde0c642",
+      "status": "recorded",
+      "recordedAt": "2026-12-26T17:31:19.997Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "19171573c9639ad9380224a2cfe74314fb37329e6350ee19b1ef302c3540a1e9.json",
+        "e88c01c619583925eecda726682f34da2429b1e9fc72f46a90a0872c6251494f.json",
+        "826158d7400ef9ef5c0e5522d9c57567bade80fd07e2857ea5e88a61bc0d7990.json"
+      ],
+      "ranAfter": [],
+      "ranWith": []
+    },
+    "export-failure-reason": {
+      "flowId": "export-failure-reason",
+      "specDigest": "982ad2019418cf3a272b189b52c3b8c457b76124efb1c954e16d5e566635c6bd",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T18:36:26.693Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "0015bb181c9b7bd1bbe84b1d5862ece160eb0897f385bcc68b92fbacf210c63e.json",
+        "361564e46c002850f3b3a0281d354e1a01fae896efbfa0566451d2393597629b.json"
+      ],
+      "noChangeSteps": [
+        2
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin",
+        "/admin/backup"
+      ]
+    },
+    "export-gated": {
+      "flowId": "export-gated",
+      "specDigest": "e5c4cdd6bdbe06ec37695eb0050bc8a77741214469efaf96913b68176aab9a8e",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T16:58:49.376Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "4d31606f50926493fe16ec8e88f4d1632cea7074d2d886bb7a017c47e253de6f.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "admin-export-backup",
+        "backup-page-admin-gated",
+        "export-backup-completes",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-cannot-export",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "admin-export-backup",
+        "backup-page-admin-gated",
+        "export-backup-completes",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-cannot-export",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/admin/backup"
+      ]
+    },
+    "profile-principal": {
+      "flowId": "profile-principal",
+      "specDigest": "0a4403c08232f932d344f3c315a141f2ad714f5a8d4f7ca502bce1b621decbff",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T15:16:04.298Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "40de3d5f27fb56e7ed4428ef6b26f617e38d0fe129c4b8126f96de461cdff1f5.json",
+        "86fac6d12c9244db4d60ffbf266531850c0fc6a80c164f6cfd7236482d595423.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "ticker-shows-messages"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "ticker-shows-messages"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/profile"
+      ]
+    },
+    "profile-signed-out": {
+      "flowId": "profile-signed-out",
+      "specDigest": "68d412dfeec208342a8698f0bc0b681b0c3a6cc2e28858badab198a69e531030",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T15:16:04.298Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "4e749616f1b1aa5a5a7c32f769b8fcd19aeb26241c2d7ce5ac8c6843f7e179a7.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "profile-principal",
+        "ticker-shows-messages"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "profile-principal",
+        "ticker-shows-messages"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/profile"
+      ],
+      "readOnly": true
+    },
+    "restore-exported-file": {
+      "flowId": "restore-exported-file",
+      "specDigest": "63e1e8cf9315529ef9ed334658bdaa858bbe276ca77f6a4e42a20a2d2ef131a6",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T18:45:08.248Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "fb98270386c981138c82308bd27850e6ffe8d35e5a05442cd1b29cf5be3f785e.json",
+        "93c4035dbd23758a88ffb8ba2a6557533077c9cea1178b353913bc7fcde09e64.json"
+      ],
+      "noChangeSteps": [
+        2
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin",
+        "/admin/backup"
+      ]
+    },
+    "restore-still-works": {
+      "flowId": "restore-still-works",
+      "specDigest": "7ace1cabe93ee8c9e349d928368e847e05554a721759569d90357ae723e7738a",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T16:58:49.376Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "4cce86be105ebeb351333e24baa9012cb71b8f93207ab149d915e155436f8d63.json"
+      ],
+      "noChangeSteps": [
+        1
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "profile-principal",
+        "profile-signed-out",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "profile-principal",
+        "profile-signed-out",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/admin/backup"
+      ]
+    },
+    "same-day-ordering": {
+      "flowId": "same-day-ordering",
+      "specDigest": "12229ea04d960361bf90f403a6c0461a05d65fbc81088022d025c48736ab832d",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T20:13:56.229Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "de909fd6dbabd4f7a33ccc189f74304a4d3d339cdf11c27ea5dae9f23ec72b6e.json",
+        "3662dae928208b5765405873027005ccf419da02b3d09a87d6c5b4e123e64048.json",
+        "0a4e7f952455809d06b9bc69af0663d99309db38acfdb717b4accec2b1741a46.json",
+        "8fa105c1c7b5550d2f695b8b2c803d649f3d0fa83ec985bd58491ffb3d6cf332.json",
+        "b0d2efcdeab71fa9ecd1f1b8409a063e0929d111a2e8009e5e69b2636772d0af.json",
+        "ec230cb48c987a6d925f039738cbb2fcb193be1b9cd9a4567a74412a36a63a4a.json",
+        "98ee32c42b49648a3c073191e736febde0c093693e805dce38be7a11cfd84e93.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "profile-principal",
+        "profile-signed-out",
+        "signed-out-profile-gate",
+        "ticker-shows-messages"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "profile-principal",
+        "profile-signed-out",
+        "signed-out-profile-gate",
+        "ticker-shows-messages"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin",
+        "/war-threads"
+      ]
+    },
+    "signed-out-cannot-export": {
+      "flowId": "signed-out-cannot-export",
+      "specDigest": "fbf2e259cc3d0484b79eac9aa0fa25c5a10c2cd8bec0f9c0d75aeb232584b2f2",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T18:45:08.248Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "cf7ad6aa8be2d3255cce58ebdfd7514fed40962d8f62b877f6e9530772b01de4.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "export-backup-download",
+        "export-failure-reason",
+        "profile-principal",
+        "profile-signed-out",
+        "restore-exported-file",
+        "restore-still-works",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages",
+        "war-threads-display"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/backup",
+        "/backup-restore",
+        "/settings",
+        "/admin",
+        "/admin/backup"
+      ],
+      "readOnly": true
+    },
+    "signed-out-profile-gate": {
+      "flowId": "signed-out-profile-gate",
+      "specDigest": "7efe9b3b54f848becabb4ab07ade3da22c420ee5628fdbb522f346b6ffa693f2",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T15:54:20.670Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "5bddd76753612beaaba4302b44ac91355c3b44ad08a41db1010d8f5d9bf92c8c.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "profile-principal",
+        "profile-signed-out",
+        "ticker-shows-messages"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "profile-principal",
+        "profile-signed-out",
+        "ticker-shows-messages"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/profile"
+      ],
+      "readOnly": true
+    },
+    "ticker-shows-messages": {
+      "flowId": "ticker-shows-messages",
+      "specDigest": "89d758f99bac4111996c96d36be9831d636b6a09c5a41b2bbd7a40619b4c8bc5",
+      "status": "recorded",
+      "recordedAt": "2026-11-26T19:48:52.787Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "4a07f555b20810b55a3173d1b1bbddb75c8727d47a5a572d7d640c1497931672.json",
+        "75862ff5356096a7368a7bac04f30bbeb7fc5b67f188c492e372b62418a9b200.json",
+        "602ad6a9f0a5cab665fe6f2ab2ecc9d5a34540d4e1edc24612f32a7c3fa5476a.json",
+        "ecc511041ec7ff0d73f87ae0815dfadaaafd4d50d58d5c2b8d24e0b12cae9d2c.json",
+        "87141af9a0812662d376486a6288fe173e3f5357861f7acb47a25eed17973e3b.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries"
+      ],
+      "ranWith": [
+        "add-ticker-entries"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/admin"
+      ]
+    },
+    "war-threads-display": {
+      "flowId": "war-threads-display",
+      "specDigest": "c3ab6a4301bfccc3d6d90c302594d2a5c2fa2efcae1927e7c3010fa42a4654ad",
+      "status": "recorded",
+      "recordedAt": "2026-11-29T20:13:56.241Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "dbb586ba715ae181bb534fbce8ff694cb6cc36d3f11af18d430844b3f820f148.json",
+        "4a37f2f7c3f5e043be7d384f22fbb02a5b5e4cfe445878c24be8490a30b3774c.json",
+        "ceff3b9bb32801027ac343dce16a534e26aa9b737a361a4a1595866db9fcc637.json"
+      ],
+      "ranAfter": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "profile-principal",
+        "profile-signed-out",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages"
+      ],
+      "ranWith": [
+        "add-ticker-entries",
+        "admin-access-and-profile-panel",
+        "profile-principal",
+        "profile-signed-out",
+        "same-day-ordering",
+        "signed-out-profile-gate",
+        "ticker-shows-messages"
+      ],
+      "passedTree": "fe3bcdf0ea6c4bb129f03067bfcfff0f834a5d04",
+      "visitedPaths": [
+        "/",
+        "/war-threads",
+        "/war-threads/2"
+      ]
+    }
+  }
+}

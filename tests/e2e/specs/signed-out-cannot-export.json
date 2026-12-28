@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "signed-out-cannot-export",
+    "kind": "interactive",
+    "goal": "A signed-out visitor cannot reach the Backup & Restore export controls",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Backup & Restore page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Login with Internet Identity"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Export Backup"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "ticker-shows-messages",
+    "kind": "interactive",
+    "goal": "The scrolling ticker shows the saved messages on the public site",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Admin page",
+      "Open the Ticker tab",
+      "Add a ticker entry with the text Wings above the harbor and press Add",
+      "Open the Home page",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Admin"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Ticker"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "entries"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Wings above the harbor"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Wings above the harbor"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Wings above the harbor"
+      }
+    ]
+  }
+}

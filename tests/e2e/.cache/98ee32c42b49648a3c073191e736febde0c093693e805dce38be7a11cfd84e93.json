@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T16:24:56.290Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Back to Home\"",
+        "target": {
+          "role": "link",
+          "name": "Back to Home"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "same-day-ordering.e2e.ts::same-day-ordering",
+      "targetId": "web",
+      "instructionDigest": "034e8678c9737970ab041f6df52fc042a4c2f9460a95fb811ded9893e1376071",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Back to Home\" from /war-threads?sort=oldest; the home page loaded at \"/\" showing the War Threads section with both posts (Second Same Day Post, First Same Day Post, June 15, 2030) and the other archive sections.",
+    "startPath": "/war-threads?sort=oldest",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Second Same Day Post"
+      },
+      {
+        "text": "Read more"
+      },
+      {
+        "text": "Share:"
+      },
+      {
+        "role": "button",
+        "name": "Copy link to clipboard",
+        "text": "Copy Link"
+      },
+      {
+        "role": "button",
+        "name": "Share on X (Twitter)",
+        "text": "𝕏"
+      },
+      {
+        "text": "f"
+      },
+      {
+        "role": "link",
+        "name": "Share by email",
+        "text": "Email"
+      },
+      {
+        "role": "heading",
+        "name": "First Same Day Post"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Back to Home"
+      },
+      {
+        "role": "image",
+        "name": "Dragon Wind"
+      },
+      {
+        "text": "Field reports and analysis from the front lines."
+      },
+      {
+        "role": "textbox",
+        "name": "Search War Threads...",
+        "placeholder": "Search War Threads..."
+      },
+      {
+        "role": "button",
+        "name": "Newest"
+      },
+      {
+        "role": "button",
+        "name": "Oldest"
+      },
+      {
+        "text": "First Same Day Post"
+      },
+      {
+        "text": "Second Same Day Post"
+      }
+    ],
+    "endWaitMs": 10799,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

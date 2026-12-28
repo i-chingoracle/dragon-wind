@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "export-backup-download",
+    "kind": "interactive",
+    "goal": "Export Backup on the admin Backup & Restore page downloads a complete, valid backup file and updates the Most Recent Backup time",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "startPath": "/admin/backup",
+    "steps": [
+      "Sign in",
+      "Open the Backup & Restore page",
+      "Press Export Backup"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Backup"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Export Backup"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Most Recent Backup"
+      },
+      {
+        "afterStep": 2,
+        "assert": "A JSON backup file downloads and the page reports the export succeeded"
+      }
+    ]
+  }
+}

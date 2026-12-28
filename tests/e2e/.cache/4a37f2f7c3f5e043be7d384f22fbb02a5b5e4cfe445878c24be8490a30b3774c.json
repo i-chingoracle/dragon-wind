@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T16:25:10.358Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Full Archive (2 entries) →\"",
+        "target": {
+          "role": "link",
+          "name": "Full Archive (2 entries) →"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "war-threads-display.e2e.ts::war-threads-display",
+      "targetId": "web",
+      "instructionDigest": "66b6fcd4e219f5bbd39710bb944e9294d1842f0f6b213688cac95c0b110a7e3f",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Full Archive (2 entries) →\" and the War Threads archive page (/war-threads) opened, showing heading \"War Threads\", search box, Newest/Oldest sort, \"Showing 1-2 of 2\", and links to \"Second Same Day Post\" and \"First Same Day Post\".",
+    "startPath": "/",
+    "endPath": "/war-threads",
+    "endAnchors": [
+      {
+        "text": "Back to Home"
+      },
+      {
+        "role": "image",
+        "name": "Dragon Wind"
+      },
+      {
+        "text": "Field reports and analysis from the front lines."
+      },
+      {
+        "role": "textbox",
+        "name": "Search War Threads...",
+        "placeholder": "Search War Threads..."
+      },
+      {
+        "role": "button",
+        "name": "Newest"
+      },
+      {
+        "role": "button",
+        "name": "Oldest"
+      },
+      {
+        "text": "Second Same Day Post"
+      },
+      {
+        "text": "First Same Day Post"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Second Same Day Post"
+      },
+      {
+        "text": "Read more"
+      },
+      {
+        "text": "Share:"
+      },
+      {
+        "role": "button",
+        "name": "Copy link to clipboard",
+        "text": "Copy Link"
+      },
+      {
+        "role": "button",
+        "name": "Share on X (Twitter)",
+        "text": "𝕏"
+      },
+      {
+        "text": "f"
+      },
+      {
+        "role": "link",
+        "name": "Share by email",
+        "text": "Email"
+      },
+      {
+        "role": "heading",
+        "name": "First Same Day Post"
+      }
+    ],
+    "endWaitMs": 10843,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

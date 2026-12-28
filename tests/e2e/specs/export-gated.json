@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "export-gated",
+    "kind": "interactive",
+    "goal": "A signed-in user who is neither admin nor a roster contributor cannot reach the export control",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "startPath": "/admin/backup",
+    "persona": "guest",
+    "steps": [
+      "Sign in"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectNoText": "Export Backup"
+      }
+    ]
+  }
+}

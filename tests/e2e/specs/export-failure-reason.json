@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "export-failure-reason",
+    "kind": "interactive",
+    "goal": "A failed export shows a specific reason in the Export Failed panel rather than the generic server-rejected message",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Backup & Restore page",
+      "Press Export Backup"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Logout"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Export Backup"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "The server rejected the export because it could not process the content"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "profile-principal",
+    "kind": "interactive",
+    "goal": "A signed-in user opens their Profile page and sees their principal ID",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Press the Profile link in the header"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Logout"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Profile"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Principal ID"
+      }
+    ]
+  }
+}

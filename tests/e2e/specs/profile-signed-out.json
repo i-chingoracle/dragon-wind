@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "profile-signed-out",
+    "kind": "interactive",
+    "goal": "A signed-out visitor to the profile page sees the login prompt",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the /profile page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Login required"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Copy principal ID"
+      }
+    ]
+  }
+}

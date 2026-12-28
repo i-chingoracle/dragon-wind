@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T19:16:58.049Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Export Backup\"",
+        "target": {
+          "role": "button",
+          "name": "Export Backup"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "restore-exported-backup.e2e.ts::restore-exported-backup",
+      "targetId": "web",
+      "instructionDigest": "5e6419403cc29fadeb8ff3803b78e3f6dae557a4554e54a5f9d22e84327e3ac3",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Export Backup on /admin/backup. The button showed \"Exporting…\" then returned to \"Export Backup\" with a confirmation: \"Export complete — Backup downloaded as dragon-wind-backup-2026-11-29.json. It contains every content area and restores through the Restore panel.\"",
+    "startPath": "/admin/backup",
+    "endPath": "/admin/backup",
+    "endAnchors": [
+      {
+        "text": "Export complete"
+      },
+      {
+        "role": "button",
+        "name": "Dismiss export confirmation"
+      }
+    ],
+    "endWaitMs": 11568,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

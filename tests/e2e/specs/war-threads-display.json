@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "war-threads-display",
+    "kind": "interactive",
+    "goal": "A published War Threads post is listed on the archive and opens on its own page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the War Threads archive page",
+      "Open the post titled Second Same Day Post"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "War Threads"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Second Same Day Post"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Second Same Day Post"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "Entry not found"
+      }
+    ]
+  }
+}

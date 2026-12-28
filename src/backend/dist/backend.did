@@ -1,0 +1,416 @@
+type _ImmutableObjectStorageRefillResult = 
+ record {
+   success: opt bool;
+   topped_up_amount: opt nat;
+ };
+type _ImmutableObjectStorageRefillInformation = record {
+                                                  proposed_top_up_amount:
+                                                   opt nat;};
+type _ImmutableObjectStorageCreateCertificateResult = 
+ record {
+   blob_hash: text;
+   method: text;
+ };
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type Timestamp = int;
+type TickerEntry = 
+ record {
+   content: text;
+   id: EntryId;
+   order: nat;
+ };
+type SortOrder = 
+ variant {
+   newest;
+   oldest;
+ };
+type RichText = text;
+type Result__1 = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type Result_9 = 
+ variant {
+   err: ExportError;
+   ok;
+ };
+type Result_8 = 
+ variant {
+   err: text;
+   ok: nat;
+ };
+type Result_7 = 
+ variant {
+   err: ExportError;
+   ok: ExportSessionId;
+ };
+type Result_6 = 
+ variant {
+   err: RestoreError;
+   ok: RestoreSessionId;
+ };
+type Result_5 = 
+ variant {
+   err: ExportError;
+   ok: ExportResult;
+ };
+type Result_4 = 
+ variant {
+   err: ExportError;
+   ok: text;
+ };
+type Result_3 = 
+ variant {
+   err: RestoreError;
+   ok: RestoreResult;
+ };
+type Result_2 = 
+ variant {
+   err: text;
+   ok: ContactSubmission;
+ };
+type Result_10 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result_1 = 
+ variant {
+   err: text;
+   ok;
+ };
+type Result = 
+ variant {
+   err: RestoreError;
+   ok;
+ };
+type RestoreSummary = 
+ record {
+   contributors: nat;
+   dragonWind: nat;
+   healingForums: nat;
+   pagesSet: vec text;
+   ticker: nat;
+   warThreads: nat;
+   zteFrank: nat;
+ };
+type RestoreSessionId = nat;
+type RestoreResult = 
+ record {
+   done: bool;
+   summary: RestoreSummary;
+ };
+type RestoreError = 
+ variant {
+   incompleteUpload: record {
+                       expected: nat;
+                       received: nat;
+                     };
+   invalidChunk: record {detail: text;};
+   invalidField: record {
+                   detail: text;
+                   path: text;
+                 };
+   invalidJson: record {detail: text;};
+   tooLarge: record {
+               actualBytes: nat;
+               limitBytes: nat;
+             };
+   unauthorized;
+   unknownSession: record {sessionId: RestoreSessionId;};
+   unsupportedVersion: record {found: opt text;};
+ };
+type PagedResult = 
+ record {
+   entries: vec BlogEntry;
+   totalCount: nat;
+   totalPages: nat;
+ };
+type PageRecord = 
+ record {
+   content: RichText;
+   updatedAt: Timestamp;
+ };
+type HttpResponse = 
+ record {
+   body: blob;
+   headers: vec HeaderField;
+   status_code: nat16;
+ };
+type HttpRequest = 
+ record {
+   body: blob;
+   headers: vec HeaderField;
+   method: text;
+   url: text;
+ };
+type HeaderField = 
+ record {
+   text;
+   text;
+ };
+type ExportSessionId = nat;
+type ExportResult = 
+ record {
+   done: bool;
+   piece: text;
+   totalChunks: nat;
+ };
+type ExportError = 
+ variant {
+   invalidChunk: record {detail: text;};
+   serializeFailed: record {detail: text;};
+   unauthorized;
+   unknownSession: record {sessionId: ExportSessionId;};
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type EntryId = nat;
+type Contributor = 
+ record {
+   addedAt: Timestamp;
+   displayName: text;
+   "principal": principal;
+ };
+type ContactSubmission = 
+ record {
+   email: text;
+   firstName: text;
+   id: EntryId;
+   message: text;
+   optedIn: bool;
+   submittedAt: Timestamp;
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+type CallerCapabilities = 
+ record {
+   hasAdminCapability: bool;
+   isAdmin: bool;
+   isContributor: bool;
+ };
+type BroadcastLogEntry = 
+ record {
+   id: EntryId;
+   recipientCount: nat;
+   sentAt: Timestamp;
+   subject: text;
+ };
+type BlogEntry = 
+ record {
+   authorPrincipal: principal;
+   content: RichText;
+   createdAt: Timestamp;
+   date: text;
+   draft: bool;
+   id: EntryId;
+   title: text;
+ };
+type BackupStatus = 
+ record {
+   lastBackupAt: opt Timestamp;
+   lastRestoreAt: opt Timestamp;
+ };
+type BackupBlob = text;
+service : {
+  _immutableObjectStorageBlobsAreLive: (hashes: vec blob) -> (vec bool) query;
+  _immutableObjectStorageBlobsToDelete: () -> (vec blob) query;
+  _immutableObjectStorageConfirmBlobDeletion: (blobs: vec blob) -> ();
+  _immutableObjectStorageCreateCertificate: (blobHash: text) ->
+   (_ImmutableObjectStorageCreateCertificateResult);
+  _immutableObjectStorageRefillCashier: (refillInformation:
+   opt _ImmutableObjectStorageRefillInformation) ->
+   (_ImmutableObjectStorageRefillResult);
+  _immutableObjectStorageUpdateGatewayPrincipals: () -> ();
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result_10);
+  _internet_identity_sign_in_start: () -> (blob);
+  /// Admin-only. Discard an export session without downloading it.
+  abortExport: (sessionId: ExportSessionId) -> (Result_9);
+  /// Admin-only. Discard an in-progress restore session without applying it.
+  abortRestore: (sessionId: RestoreSessionId) -> (Result);
+  addContributor: ("principal": principal, displayName: text) -> (Result_1);
+  addDragonWindEntry: (title: text, content: text, date: text, draft:
+   bool) -> (Result_8);
+  addHealingForumsEntry: (title: text, content: text, date: text, draft:
+   bool) -> (Result_8);
+  /// Record a media URL after a successful object-storage upload.
+  /// Only Admin or Contributor may call this.
+  addMediaUrl: (url: text) -> ();
+  addTickerEntry: (content: text) -> (Result_8);
+  addWarThreadsEntry: (title: text, content: text, date: text, draft:
+   bool) -> (Result_8);
+  addZTEFrankEntry: (title: text, content: text, date: text, draft: bool) ->
+   (Result_8);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  /// Admin-only. Open a chunked export download and return its session id.
+  beginExport: () -> (Result_7);
+  /// Admin-only. Open a chunked restore upload and return its session id.
+  beginRestore: (totalChunks: nat, totalBytes: nat) -> (Result_6);
+  /// Admin-only. Perform one bounded unit of export work. Returns `done = false`
+  /// while work remains; repeat until `done = true`. Each call renders the next
+  /// bounded piece from the stable data and returns it in `piece`; the caller
+  /// appends the pieces in order to assemble the document. The session retains
+  /// only its cursor state and the most recent piece, never the whole document,
+  /// so peak Wasm memory stays bounded regardless of snapshot size.
+  commitExport: (sessionId: ExportSessionId) -> (Result_5);
+  /// Admin-only. Finish a completed chunked restore in bounded steps.
+  /// 
+  /// A large snapshot cannot be parsed and applied in a single message without
+  /// exceeding the per-message instruction limit, so this method performs one
+  /// bounded unit of work per call and reports progress through `done`:
+  /// 
+  ///   1. assemble the uploaded chunks and validate the version/pages (phase 0),
+  ///   2. stage the parsed records in bounded batches (phase 1),
+  ///   3. apply the staged records to live content in bounded batches (phase 2).
+  /// 
+  /// The payload is never parsed as one JSON document: each record is sliced
+  /// out of the raw text and parsed on its own, so no single message's cost
+  /// grows with the size of the snapshot. Each call returns `done = false`
+  /// while work remains; the caller repeats `commitRestore` until it returns
+  /// `done = true` with the restore summary. The session is discarded only on
+  /// the final step. On any failure the current site content is left unchanged
+  /// and the session is kept so the caller may retry or abort.
+  commitRestore: (sessionId: RestoreSessionId) -> (Result_3);
+  /// Admin-only: delete a contact submission by id
+  /// Admin-only: delete a contact submission by id
+  deleteContactSubmission: (id: nat) -> (Result_1);
+  deleteDragonWindEntry: (id: EntryId) -> (Result_1);
+  deleteHealingForumsEntry: (id: EntryId) -> (Result_1);
+  deleteTickerEntry: (id: EntryId) -> (Result_1);
+  deleteWarThreadsEntry: (id: EntryId) -> (Result_1);
+  deleteZTEFrankEntry: (id: EntryId) -> (Result_1);
+  execute: (qJson: text) -> (Result__1) query;
+  /// Admin-only. Serialize all site content into a single downloadable text
+  /// blob and record the backup timestamp.
+  exportBackup: () -> (BackupBlob);
+  getAboutPage: () -> (PageRecord) query;
+  getApiDoc: () -> (text) query;
+  /// Report the timestamps of the most recent backup and restore.
+  getBackupStatus: () -> (BackupStatus) query;
+  getBaseRules: () -> (PageRecord) query;
+  /// Admin-only: view broadcast log
+  /// Admin-only: view broadcast log
+  getBroadcastLog: () -> (vec BroadcastLogEntry) query;
+  /// Effective capability summary for the caller, so the frontend can tell
+  /// whether the signed-in user has admin capability and whether that
+  /// capability comes from the contributor roster.
+  getCallerCapabilities: () -> (CallerCapabilities) query;
+  getCallerUserRole: () -> (UserRole) query;
+  /// Admin-only: view all contact form submissions
+  /// Admin-only: view all contact form submissions
+  getContactSubmissions: () -> (vec ContactSubmission) query;
+  getContributors: () -> (vec Contributor) query;
+  getDragonWindAllEntries: () -> (vec BlogEntry) query;
+  getDragonWindEntries: () -> (vec BlogEntry) query;
+  getDragonWindEntriesPaginated: (page: nat, pageSize: nat, searchQuery:
+   text, sort: opt SortOrder) -> (PagedResult) query;
+  getDragonWindEntry: (id: EntryId) -> (opt BlogEntry) query;
+  getDragonWindEntryAdmin: (id: EntryId) -> (opt BlogEntry) query;
+  /// Admin-only. Return one emitted piece of a finished export by index.
+  /// 
+  /// The export is a generator that does not retain the whole document, so only
+  /// the most recently emitted piece (`index = totalChunks - 1`) can be re-served
+  /// from the session. The frontend assembles the document from the `piece`
+  /// returned by each `commitExport` call; this method exists for the final
+  /// piece and for compatibility.
+  getExportChunk: (sessionId: ExportSessionId, index: nat) -> (Result_4);
+  getHealingForumsAllEntries: () -> (vec BlogEntry) query;
+  getHealingForumsEntries: () -> (vec BlogEntry) query;
+  getHealingForumsEntriesPaginated: (page: nat, pageSize: nat, searchQuery:
+   text, sort: opt SortOrder) -> (PagedResult) query;
+  getHealingForumsEntry: (id: EntryId) -> (opt BlogEntry) query;
+  getHealingForumsEntryAdmin: (id: EntryId) -> (opt BlogEntry) query;
+  /// Return all tracked media URLs. Query — free to call.
+  getMediaUrls: () -> (vec text) query;
+  getSupportPage: () -> (PageRecord) query;
+  getTicker: () -> (vec TickerEntry) query;
+  getWarThreadsAllEntries: () -> (vec BlogEntry) query;
+  getWarThreadsEntries: () -> (vec BlogEntry) query;
+  getWarThreadsEntriesPaginated: (page: nat, pageSize: nat, searchQuery:
+   text, sort: opt SortOrder) -> (PagedResult) query;
+  getWarThreadsEntry: (id: EntryId) -> (opt BlogEntry) query;
+  getWarThreadsEntryAdmin: (id: EntryId) -> (opt BlogEntry) query;
+  getZTEFrankAllEntries: () -> (vec BlogEntry) query;
+  getZTEFrankEntries: () -> (vec BlogEntry) query;
+  getZTEFrankEntriesPaginated: (page: nat, pageSize: nat, searchQuery: 
+   text, sort: opt SortOrder) -> (PagedResult) query;
+  getZTEFrankEntry: (id: EntryId) -> (opt BlogEntry) query;
+  getZTEFrankEntryAdmin: (id: EntryId) -> (opt BlogEntry) query;
+  http_request: (request: HttpRequest) -> (HttpResponse) query;
+  isCallerAdmin: () -> (bool) query;
+  removeContributor: ("principal": principal) -> (Result_1);
+  /// Remove a media URL (Admin only).
+  removeMediaUrl: (url: text) -> ();
+  /// Admin-only. Restore all site content from a single backup blob,
+  /// overwriting the current data (destructive). Records the restore timestamp
+  /// on success. Returns a machine-readable error on failure.
+  restoreBackup: ("blob": BackupBlob) -> (Result_3);
+  schema: () -> (text) query;
+  /// Admin-only: send broadcast email individually to each opted-in contact
+  /// Admin-only: send broadcast email individually to each opted-in contact
+  sendBroadcast: (subject: text, richTextBody: text) -> (Result_1);
+  setAboutPage: (content: text) -> (Result_1);
+  setBaseRules: (content: text) -> (Result_1);
+  setDragonWindDraftStatus: (id: EntryId, draft: bool) -> (Result_1);
+  setHealingForumsDraftStatus: (id: EntryId, draft: bool) -> (Result_1);
+  setSupportPage: (content: text) -> (Result_1);
+  setWarThreadsDraftStatus: (id: EntryId, draft: bool) -> (Result_1);
+  setZTEFrankDraftStatus: (id: EntryId, draft: bool) -> (Result_1);
+  /// Public: any visitor can submit a contact form
+  /// Public: any visitor can submit a contact form
+  submitContact: (firstName: text, email: text, message: text, optedIn:
+   bool) -> (Result_2);
+  updateContributor: ("principal": principal, displayName: text) ->
+   (Result_1);
+  updateDragonWindEntry: (id: EntryId, title: text, content: text, date:
+   text, draft: bool) -> (Result_1);
+  updateHealingForumsEntry: (id: EntryId, title: text, content: text, date:
+   text, draft: bool) -> (Result_1);
+  updateTickerEntry: (id: EntryId, content: text) -> (Result_1);
+  updateWarThreadsEntry: (id: EntryId, title: text, content: text, date:
+   text, draft: bool) -> (Result_1);
+  updateZTEFrankEntry: (id: EntryId, title: text, content: text, date: 
+   text, draft: bool) -> (Result_1);
+  /// Admin-only. Upload one chunk of a restore payload by index.
+  uploadRestoreChunk: (sessionId: RestoreSessionId, index: nat, chunk:
+   text) -> (Result);
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T15:52:53.115Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Profile\"",
+        "target": {
+          "role": "link",
+          "name": "Profile"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "admin-access-and-profile-panel.e2e.ts::admin-access-and-profile-panel",
+      "targetId": "web",
+      "instructionDigest": "1cc8c2e2eb502167e0e1c727f92b6f001847733fe911e702843437f31c20e296",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Profile link in the header; the app navigated to /profile showing the \"Profile\" heading, a Copy button, and the Internet Identity Principal ID (gp3a7-hekfg-...-jqe).",
+    "startPath": "/admin/backup",
+    "endPath": "/profile",
+    "endAnchors": [
+      {
+        "text": "Profile"
+      },
+      {
+        "role": "button",
+        "name": "Copy"
+      },
+      {
+        "text": "Internet Identity Principal ID"
+      },
+      {
+        "role": "document",
+        "name": "Profile — Dragon Wind"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Backup & Restore"
+      },
+      {
+        "text": "Export all site content as a downloadable backup, or restore from a previously saved file."
+      },
+      {
+        "role": "heading",
+        "name": "Export Backup"
+      },
+      {
+        "text": "Download a single JSON file containing every blog area, the base rules, support and about pages, the ticker, and contributors."
+      },
+      {
+        "text": "Most Recent Backup"
+      },
+      {
+        "text": "No backup has been created yet"
+      },
+      {
+        "role": "button",
+        "name": "Export Backup"
+      },
+      {
+        "role": "heading",
+        "name": "Restore from Backup"
+      }
+    ],
+    "endWaitMs": 10750,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

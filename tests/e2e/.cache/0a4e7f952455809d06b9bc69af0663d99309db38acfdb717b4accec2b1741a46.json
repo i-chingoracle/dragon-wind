@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T16:24:56.285Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Add Entry\" in \"War Threads Updates\" (1 of 4)",
+        "target": {
+          "role": "button",
+          "name": "Add Entry",
+          "within": "War Threads Updates",
+          "position": {
+            "index": 0,
+            "of": 4
+          }
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"First Same Day Post\" into textbox \"Title\" in \"Add War Threads Updates Entry\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title",
+          "placeholder": "Entry title",
+          "within": "Add War Threads Updates Entry"
+        },
+        "value": "First Same Day Post"
+      },
+      {
+        "name": "type",
+        "summary": "type \"2030-06-15\" into textbox \"Date\" in \"Add War Threads Updates Entry\"",
+        "target": {
+          "role": "textbox",
+          "name": "Date",
+          "within": "Add War Threads Updates Entry"
+        },
+        "value": "2030-06-15"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save Entry\" in \"Add War Threads Updates Entry\"",
+        "target": {
+          "role": "button",
+          "name": "Save Entry",
+          "within": "Add War Threads Updates Entry"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "same-day-ordering.e2e.ts::same-day-ordering",
+      "targetId": "web",
+      "instructionDigest": "a3a50c3bc12669162c6712dc946985f99597aa2df9d32fa005d9105dbb1e35e2",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened Add Entry under War Threads Updates, entered title \"First Same Day Post\" and date 2030-06-15, and saved. The list now shows \"First Same Day Post\" with status Published and date 2030-06-15 (Showing 1–1 of 1).",
+    "startPath": "/admin",
+    "endPath": "/admin",
+    "endAnchors": [
+      {
+        "text": "First Same Day Post"
+      },
+      {
+        "text": "Published"
+      },
+      {
+        "role": "button",
+        "name": "Draft"
+      },
+      {
+        "text": "Showing 1–1 of 1"
+      },
+      {
+        "role": "button",
+        "name": "Previous page"
+      },
+      {
+        "text": "Page 1 of 1"
+      },
+      {
+        "role": "button",
+        "name": "Next page"
+      },
+      {
+        "role": "spinbutton",
+        "name": "Jump to page",
+        "placeholder": "#"
+      }
+    ],
+    "endWaitMs": 11252,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

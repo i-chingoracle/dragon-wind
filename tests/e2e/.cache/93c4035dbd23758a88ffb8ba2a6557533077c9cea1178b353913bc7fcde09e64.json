@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T18:35:20.011Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Admin\"",
+        "target": {
+          "role": "link",
+          "name": "Admin"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap link \"Backup & Restore\"",
+        "target": {
+          "role": "link",
+          "name": "Backup & Restore"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "restore-exported-file.e2e.ts::restore-exported-file",
+      "targetId": "web",
+      "instructionDigest": "e6782f21c56fa1d88ec7e6797cad18f04f7d98b8dbd53b6d160f2bb812660d22",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened Admin → Backup & Restore; the page at /admin/backup shows \"Backup & Restore\" with Export Backup and Restore from Backup sections, including the \"Click to choose a backup file\" button (not pressed).",
+    "startPath": "/",
+    "endPath": "/admin/backup",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Backup & Restore"
+      },
+      {
+        "text": "Export all site content as a downloadable backup, or restore from a previously saved file."
+      },
+      {
+        "role": "heading",
+        "name": "Export Backup"
+      },
+      {
+        "text": "Download a single JSON file containing every blog area, the base rules, support and about pages, the ticker, and contributors."
+      },
+      {
+        "text": "Most Recent Backup"
+      },
+      {
+        "role": "button",
+        "name": "Export Backup"
+      },
+      {
+        "role": "heading",
+        "name": "Restore from Backup"
+      },
+      {
+        "text": "Upload a previously exported backup file to replace all current site content. This is destructive and cannot be undone."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "War Threads"
+      },
+      {
+        "text": "No entries yet"
+      },
+      {
+        "role": "heading",
+        "name": "Healing Forums"
+      },
+      {
+        "role": "heading",
+        "name": "Dragon Wind"
+      },
+      {
+        "role": "heading",
+        "name": "ZTE Frank"
+      },
+      {
+        "role": "document",
+        "name": "Dragon Wind"
+      }
+    ],
+    "endWaitMs": 10850,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

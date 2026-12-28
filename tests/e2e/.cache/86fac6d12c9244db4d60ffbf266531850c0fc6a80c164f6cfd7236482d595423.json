@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T15:16:00.756Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Profile\"",
+        "target": {
+          "role": "link",
+          "name": "Profile"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "profile-principal.e2e.ts::profile-principal",
+      "targetId": "web",
+      "instructionDigest": "13a1d3d47addce36c0c1549679fc5af972d13a8fe469c1f97fdf5a987318ebdb",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the Profile link in the header; the app navigated to /profile, which shows \"Profile\", a Copy button, and the Internet Identity Principal ID nbr6s-jzpgv-3hhog-bkhmu-asbtf-4ziud-3vluu-7pcri-u4gnx-tiu4q-hae.",
+    "startPath": "/",
+    "endPath": "/profile",
+    "endAnchors": [
+      {
+        "text": "Profile"
+      },
+      {
+        "role": "button",
+        "name": "Copy"
+      },
+      {
+        "text": "Internet Identity Principal ID"
+      },
+      {
+        "role": "document",
+        "name": "Profile — Dragon Wind"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "War Threads"
+      },
+      {
+        "text": "No entries yet"
+      },
+      {
+        "role": "heading",
+        "name": "Healing Forums"
+      },
+      {
+        "role": "heading",
+        "name": "Dragon Wind"
+      },
+      {
+        "role": "heading",
+        "name": "ZTE Frank"
+      },
+      {
+        "role": "document",
+        "name": "Dragon Wind"
+      }
+    ],
+    "endWaitMs": 10773,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

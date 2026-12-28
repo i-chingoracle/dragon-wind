@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "restore-exported-file",
+    "kind": "interactive",
+    "goal": "The Restore flow on the Backup & Restore page is still available and its restore panel is present after the export change",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Backup & Restore page",
+      "Press Click to choose a backup file"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Logout"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Restore from Backup"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Most Recent Restore"
+      }
+    ]
+  }
+}

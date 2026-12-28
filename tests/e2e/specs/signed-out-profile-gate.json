@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "signed-out-profile-gate",
+    "kind": "interactive",
+    "goal": "A signed-out visitor is asked to log in on the profile page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the profile page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Login required"
+      }
+    ]
+  }
+}

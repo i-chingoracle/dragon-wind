@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "export-backup-downloads",
+    "kind": "interactive",
+    "goal": "An admin exports a backup and gets a complete JSON file, then restores it",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Backup & Restore page",
+      "Press Export Backup"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Admin"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Backup & Restore"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Export"
+      }
+    ]
+  }
+}

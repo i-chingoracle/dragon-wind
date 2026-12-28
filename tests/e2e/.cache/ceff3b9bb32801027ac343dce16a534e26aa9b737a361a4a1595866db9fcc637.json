@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T16:25:10.359Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Jun 15, 2030 Second Same Day Post\"",
+        "target": {
+          "role": "link",
+          "name": "Jun 15, 2030 Second Same Day Post"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "war-threads-display.e2e.ts::war-threads-display",
+      "targetId": "web",
+      "instructionDigest": "1ea427c4cb06ed2be952d334819aed234f5c63ad9945c56c7c373ed04a03b414",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the \"Second Same Day Post\" link in the War Threads archive; the post page opened at /war-threads/2 with heading \"Second Same Day Post\" and date June 15, 2030.",
+    "startPath": "/war-threads",
+    "endPath": "/war-threads/2",
+    "endAnchors": [
+      {
+        "role": "link",
+        "name": "Back to War Threads"
+      },
+      {
+        "text": "Previous"
+      },
+      {
+        "text": "Next"
+      },
+      {
+        "role": "heading",
+        "name": "Second Same Day Post"
+      },
+      {
+        "text": "Share:"
+      },
+      {
+        "role": "button",
+        "name": "Copy link to clipboard",
+        "text": "Copy Link"
+      },
+      {
+        "role": "button",
+        "name": "Share on X (Twitter)",
+        "text": "𝕏"
+      },
+      {
+        "text": "f"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Back to Home"
+      },
+      {
+        "role": "image",
+        "name": "Dragon Wind"
+      },
+      {
+        "role": "heading",
+        "name": "War Threads"
+      },
+      {
+        "text": "Field reports and analysis from the front lines."
+      },
+      {
+        "role": "textbox",
+        "name": "Search War Threads...",
+        "placeholder": "Search War Threads..."
+      },
+      {
+        "role": "button",
+        "name": "Newest"
+      },
+      {
+        "role": "button",
+        "name": "Oldest"
+      },
+      {
+        "text": "Second Same Day Post"
+      }
+    ],
+    "endWaitMs": 10751,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

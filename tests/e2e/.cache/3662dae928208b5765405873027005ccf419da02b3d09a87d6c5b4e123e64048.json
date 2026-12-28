@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-29T16:24:56.284Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Admin\"",
+        "target": {
+          "role": "link",
+          "name": "Admin"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "same-day-ordering.e2e.ts::same-day-ordering",
+      "targetId": "web",
+      "instructionDigest": "e1da43051e514eeb535b95b459f1135f9586e0a4375698df4c988fb3b32bf473",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Admin link and the Admin Dashboard opened at /admin with the Content tab selected, showing War Threads Updates, ZTE Frank, Healing Forums, and Dragon Wind Blog sections, each with an \"Add Entry\" button.",
+    "startPath": "/",
+    "endPath": "/admin",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Admin Dashboard"
+      },
+      {
+        "text": "Manage content, contributors, and site settings."
+      },
+      {
+        "role": "link",
+        "name": "Backup & Restore"
+      },
+      {
+        "text": "Signed-in Principal ID"
+      },
+      {
+        "role": "tab",
+        "name": "Content",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Pages"
+      },
+      {
+        "role": "tab",
+        "name": "Contributors"
+      },
+      {
+        "role": "tab",
+        "name": "Ticker"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "War Threads"
+      },
+      {
+        "text": "No entries yet"
+      },
+      {
+        "role": "heading",
+        "name": "Dragon Wind"
+      },
+      {
+        "role": "document",
+        "name": "Dragon Wind"
+      }
+    ],
+    "endWaitMs": 10799,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

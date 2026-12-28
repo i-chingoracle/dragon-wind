@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "same-day-ordering",
+    "kind": "interactive",
+    "goal": "Add two posts with the same date and see the newer one first on the home page, the archive and the admin list",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the admin content area",
+      "Add a War Threads post titled First Same Day Post with the date 2030-06-15 and publish it",
+      "Add a War Threads post titled Second Same Day Post with the date 2030-06-15 and publish it",
+      "Open the War Threads archive page",
+      "Switch the archive to oldest first",
+      "Open the home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Admin"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "War Threads Updates"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "First Same Day Post"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Second Same Day Post"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Second Same Day Post"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "First Same Day Post"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "War Threads"
+      }
+    ]
+  }
+}

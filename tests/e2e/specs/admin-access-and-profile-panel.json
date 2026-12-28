@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "admin-access-and-profile-panel",
+    "kind": "interactive",
+    "goal": "Open the admin areas and see the profile page with the principal ID and copy action",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Admin dashboard",
+      "Open the Backup and Restore page",
+      "Open the profile page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dragon Wind"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Contributors"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Backup"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Principal ID"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Copy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-26T19:48:52.707Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Add Ticker\" in \"2 / 30 entries\"",
+        "target": {
+          "role": "button",
+          "name": "Add Ticker",
+          "within": "2 / 30 entries"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Wings above the harbor\" into textbox \"Content (HTML compatible)\" in \"Add Ticker Entry\"",
+        "target": {
+          "role": "textbox",
+          "name": "Content (HTML compatible)",
+          "placeholder": "Ticker message...",
+          "within": "Add Ticker Entry"
+        },
+        "value": "Wings above the harbor"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save\" in \"Add Ticker Entry\"",
+        "target": {
+          "role": "button",
+          "name": "Save",
+          "within": "Add Ticker Entry"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "ticker-shows-messages.e2e.ts::ticker-shows-messages",
+      "targetId": "web",
+      "instructionDigest": "95d36e4a249735cc830fad89cf951dc8bc1a1f77acc24461c3adfb8576c2e608",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened Add Ticker, typed \"Wings above the harbor\" into the Content field, and pressed Save. The dialog closed and the Ticker tab now shows 3 / 30 entries with the new entry \"Wings above the harbor\" (Order: 2); the ticker also displays it.",
+    "startPath": "/admin",
+    "endPath": "/admin",
+    "endAnchors": [
+      {
+        "text": "Wings above the harbor"
+      },
+      {
+        "text": "Order: 2"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "2 / 30 entries"
+      }
+    ],
+    "endWaitMs": 11159,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
